@@ -16,9 +16,9 @@ jobs:
         include:
           - { target: x86_64-unknown-linux-gnu, os: ubuntu-22.04 }
           - { target: aarch64-unknown-linux-gnu, os: ubuntu-22.04-arm }
-          # Both macOS targets build on Apple silicon; the x86_64 one is a cross build.
-          - { target: aarch64-apple-darwin, os: macos-14 }
-          - { target: x86_64-apple-darwin, os: macos-14 }
+          # Both macOS targets build on Apple silicon (macos-latest); the x86_64 one is a cross build.
+          - { target: aarch64-apple-darwin, os: macos-latest }
+          - { target: x86_64-apple-darwin, os: macos-latest }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
