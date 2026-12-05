@@ -1,0 +1,9 @@
+{
+  "id": "example",
+  "name": "Example",
+  "description": "A minimal extension: one hook, one route, one screen.",
+  "bin": "example-extension",
+  "readme": "extensions/example/README.md",
+  "capabilities": ["add screens", "serve routes", "read events"],
+  "hooks": ["on_event"]
+}

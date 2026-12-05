@@ -1,0 +1,9 @@
+{
+  "name": "pdo-extension-template",
+  "private": true,
+  "description": "Builds the screens of the extensions of this repository",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "esbuild": "0.25.5"
+  }
+}

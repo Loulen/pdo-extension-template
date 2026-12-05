@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+# One folder per extension under `extensions/`: this repository can publish several.
+members = ["extensions/*"]
+
+[workspace.package]
+edition = "2021"
+license = "Apache-2.0"
